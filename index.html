@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#cf9871" />
+    <title>Happy Birthday Wiyona</title>
+  </head>
+  <body>
+    <canvas id="scene" aria-label="A 3D birthday gift box with Happy Birthday Wiyona written on its opening lid."></canvas>
+    <div id="memory-ui" aria-live="polite"></div>
+    <div class="music-controls" role="group" aria-label="Music controls">
+      <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">Play music</button>
+      <label class="music-volume-control" for="music-volume">
+        <span>Volume</span>
+        <input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.5" aria-valuetext="50%">
+        <output id="music-volume-value" for="music-volume">50%</output>
+      </label>
+      <span id="music-status" class="music-status" aria-live="polite"></span>
+    </div>
+    <audio id="background-music" src="/assets/birthday.mp3" preload="metadata" loop></audio>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
